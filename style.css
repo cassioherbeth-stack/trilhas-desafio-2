@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #292929;
+    background-color: #f5f5f5;
+}
+
+.pagina {
+    display: flex;
+    max-width: 1100px;
+    min-height: 100vh;
+    margin: auto;
+    background-color: white;
+}
+
+.formulario {
+    width: 55%;
+    padding: 35px 55px;
+}
+
+h1 {
+    font-size: 23px;
+    margin: 0 0 10px;
+}
+
+.formulario > p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+h2 {
+    font-size: 14px;
+    margin: 35px 0 20px;
+}
+
+.campo {
+    margin-bottom: 17px;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 41px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 13px;
+    background: white;
+}
+
+.campo input:focus,
+.campo select:focus {
+    outline: 1px solid #2135a6;
+}
+
+.campo input.invalido {
+    border-color: #df3232;
+}
+
+.erro {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #df3232;
+}
+
+.termos {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-top: 30px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.termos input {
+    margin-top: 3px;
+}
+
+.destaque {
+    color: #ef3d16;
+}
+
+#resultado {
+    font-size: 13px;
+    color: #18733a;
+}
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+button {
+    padding: 11px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.cancelar {
+    background: white;
+    color: #ef3d16;
+    border: 1px solid #ef3d16;
+}
+
+.enviar {
+    background: #ef3d16;
+    color: white;
+    border: 1px solid #ef3d16;
+}
+
+.lateral {
+    width: 45%;
+    background: #2135a6;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 75px 25px;
+}
+
+.ilustracao {
+    width: 100%;
+    max-width: 380px;
+}
+
+.logo {
+    width: 190px;
+    max-width: 100%;
+    margin-top: 45px;
+}
+
+@media (max-width: 750px) {
+    .pagina {
+        flex-direction: column;
+    }
+
+    .formulario, .lateral {
+        width: 100%;
+    }
+
+    .formulario {
+        padding: 30px 25px;
+    }
+
+    .lateral {
+        padding: 30px;
+    }
+
+    .ilustracao {
+        max-width: 260px;
+    }
+
+    .logo {
+        margin-top: 20px;
+    }
+}

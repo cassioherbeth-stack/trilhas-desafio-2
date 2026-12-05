@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Programa Trilhas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="pagina">
+        <section class="formulario">
+            <h1>Formulário de inscrição</h1>
+            <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+
+            <form id="formInscricao" novalidate>
+                <h2>Informações do participante</h2>
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" placeholder="Maria Silva">
+                </div>
+
+                <div class="campo">
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="text" id="nascimento" placeholder="06/05/2000" maxlength="10">
+                    <small id="erroNascimento" class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" placeholder="123.456.789-00" maxlength="14">
+                    <small id="erroCpf" class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo">
+                        <option value="">Selecione</option>
+                        <option>Feminino</option>
+                        <option>Masculino</option>
+                        <option>Outro</option>
+                        <option>Prefiro não informar</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="daianesilva@gmail.com">
+                    <small id="erroEmail" class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" placeholder="(98) 98888-8888">
+                    <small id="erroTelefone" class="erro"></small>
+                </div>
+
+                <label class="termos">
+                    <input type="checkbox" id="termos">
+                    <span>Declaro que li e concordo com os <span class="destaque">Termos e Condições</span> e com a <span class="destaque">Política de Privacidade</span>.</span>
+                </label>
+
+                <p id="resultado"></p>
+
+                <div class="botoes">
+                    <button type="reset" class="cancelar">Cancelar</button>
+                    <button type="submit" class="enviar">Fazer inscrição</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="lateral">
+            <img class="ilustracao" src="imagens/ilustracao.png" alt="Ilustração de estudante com livros">
+            <img class="logo" src="imagens/logo.png" alt="Programa Trilhas e Inova Maranhão">
+        </aside>
+    </main>
+</body>
+</html>
