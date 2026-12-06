@@ -22,6 +22,28 @@
                 </div>
 
                 <div class="campo">
+                    <label for="data">Data de nascimento</label>
+                    <input type="text" id="data" placeholder="DD/MM/AAAA" maxlength="10">
+                    <small id="erroData" class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" placeholder="123.456.789-00" maxlength="14">
+                    <small id="erroCpf" class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo">
+                        <option>Feminino</option>
+                        <option>Masculino</option>
+                        <option>Outro</option>
+                        <option>Prefiro não informar</option>
+                    </select>
+                </div>
+
+                <div class="campo">
                     <label for="email">E-mail</label>
                     <input type="email" id="email" placeholder="daianesilva@gmail.com">
                     <small id="erroEmail" class="erro"></small>
@@ -37,6 +59,17 @@
                     <button type="reset" class="cancelar">Cancelar</button>
                     <button type="submit" class="enviar">Fazer inscrição</button>
                 </div>
+
+                <label class="termos">
+                    <input type="checkbox" id="termos">
+                    <span>
+                        Declaro que li e concordo com os
+                        <a href="#" class="destaque">Termos e Condições</a> e com a
+                        <a href="#" class="destaque">Política de Privacidade</a>.
+                    </span>
+                </label>
+                <p id="resultado"></p>
+                
             </form>
         </section>
 
