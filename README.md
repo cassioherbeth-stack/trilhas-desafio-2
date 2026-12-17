@@ -1,45 +1,49 @@
-# Trilhas - Desafio 2
+# Trilhas — Desafio 2
 
-## Formulário de Inscrição com Validação
+## Formulário de inscrição com validação
 
-Projeto desenvolvido para o Desafio 2 do Programa Trilhas, com o objetivo de criar uma página de inscrição seguindo o modelo disponibilizado no Figma.
+Projeto desenvolvido em dupla para o Desafio 2 do Programa Trilhas, na trilha de Desenvolvimento Front-end. A proposta foi construir uma página de inscrição seguindo o modelo disponibilizado no Figma, aplicando HTML, CSS e JavaScript.
 
-O formulário utiliza HTML, CSS e JavaScript para estruturar a página, estilizar os elementos e validar os dados informados pelo usuário.
+**[Acessar a aplicação publicada](https://cassioherbeth-stack.github.io/trilhas-desafio-2/)**
 
 ## Tecnologias utilizadas
 
-- **HTML5:** estrutura da página e dos campos do formulário.
+- **HTML5:** estrutura da página, campos e rótulos do formulário.
 - **CSS3:** estilização, cores, espaçamentos e organização do layout.
-- **JavaScript:** validação dos campos e exibição de mensagens de erro.
+- **JavaScript:** máscaras de entrada, validação dos dados e mensagens de erro.
+- **Figma:** referência visual para a construção da interface.
+- **Git e GitHub:** controle de versão e colaboração.
+- **GitHub Pages:** publicação da aplicação.
 
 ## Funcionalidades
 
-O formulário foi planejado para conter os seguintes campos:
+O formulário apresenta campos de nome completo, data de nascimento, CPF, sexo, e-mail, telefone e aceite dos termos.
 
-- Nome completo
-- Data de nascimento
-- CPF
-- Sexo
-- E-mail
-- Telefone
-- Aceite dos termos e condições
+As validações implementadas em JavaScript são:
 
-As validações previstas são:
+| Campo | Validação |
+| --- | --- |
+| Telefone | Formato e quantidade de 10 ou 11 dígitos, incluindo DDD. |
+| E-mail | Verificação do formato do endereço. |
+| CPF | Quantidade de dígitos, rejeição de sequências repetidas e cálculo dos dígitos verificadores. |
+| Data de nascimento | Formato DD/MM/AAAA, existência da data, ano a partir de 1900 e rejeição de datas futuras. |
 
-- **Telefone:** verificar se possui DDD e 10 ou 11 dígitos.
-- **E-mail:** conferir se o endereço possui um formato válido.
-- **CPF:** verificar os 11 dígitos e a validade do CPF.
-- **Data de nascimento:** impedir datas inexistentes ou futuras.
+O formulário também possui máscaras para CPF e data de nascimento, mensagens de erro junto aos respectivos campos, confirmação visual quando as quatro validações são satisfeitas e botão de cancelamento para limpar os dados e as mensagens.
 
-Quando um dado inválido for informado, uma mensagem de erro deverá aparecer abaixo do campo correspondente.
+A aplicação é uma demonstração acadêmica executada no navegador. Não envia inscrições a um servidor nem possui banco de dados. Nome, sexo e aceite dos termos não possuem validação personalizada nesta versão.
 
-## Como executar o projeto
+## Como executar
 
-1. Baixe ou clone este repositório.
-2. Abra a pasta do projeto no Visual Studio Code.
-3. Instale a extensão Live Server, caso ainda não tenha.
-4. Clique com o botão direito no arquivo `index.html`.
-5. Selecione **Open with Live Server** para visualizar o formulário no navegador.
+Acesse a [versão publicada](https://cassioherbeth-stack.github.io/trilhas-desafio-2/) ou execute localmente:
+
+```bash
+git clone https://github.com/cassioherbeth-stack/trilhas-desafio-2.git
+cd trilhas-desafio-2
+```
+
+Abra o arquivo `index.html` no navegador. Também é possível abrir a pasta no Visual Studio Code e usar a extensão Live Server. Não é necessário instalar dependências.
+
+Para testar o formulário, utilize dados fictícios.
 
 ## Estrutura do projeto
 
